@@ -57,5 +57,5 @@ Decision Tree Regressor achieved the best performance.
 
 ## Author
 
-Chinni
+TRIVENI
 B.Tech Artificial Intelligence & Machine Learning
